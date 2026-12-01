@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28 03:46 JST",
+  "generated_at": "2026-12-01 10:27 JST",
   "themes": {
     "defense": {
       "label": "防衛・安全保障",
@@ -13,29 +13,29 @@
       "etfs": [
         {
           "ticker": "ITA",
-          "price": 70.36,
-          "chg_1d": 2.31,
-          "chg_5d": 3.17,
-          "chg_20d": -1.5,
-          "vol_ratio": 0.25,
+          "price": 71.19,
+          "chg_1d": 1.18,
+          "chg_5d": 7.59,
+          "chg_20d": null,
+          "vol_ratio": 0.55,
           "signal": "🟢 強気"
         },
         {
           "ticker": "XAR",
-          "price": 220.03,
-          "chg_1d": 2.86,
-          "chg_5d": 2.25,
-          "chg_20d": -6.49,
-          "vol_ratio": 0.39,
-          "signal": "🟡 中立"
+          "price": 223.88,
+          "chg_1d": 1.75,
+          "chg_5d": 8.9,
+          "chg_20d": null,
+          "vol_ratio": 0.88,
+          "signal": "🟢 強気"
         },
         {
           "ticker": "DFEN",
-          "price": 47.03,
-          "chg_1d": 6.47,
-          "chg_5d": 7.87,
-          "chg_20d": -8.38,
-          "vol_ratio": 0.64,
+          "price": 48.9,
+          "chg_1d": 3.98,
+          "chg_5d": 23.17,
+          "chg_20d": null,
+          "vol_ratio": 0.79,
           "signal": "🟢 強気"
         }
       ]
@@ -51,30 +51,30 @@
       "etfs": [
         {
           "ticker": "XLE",
-          "price": 61.67,
-          "chg_1d": 1.26,
-          "chg_5d": 1.28,
-          "chg_20d": -10.25,
-          "vol_ratio": 0.57,
+          "price": 62.22,
+          "chg_1d": 0.89,
+          "chg_5d": 2.83,
+          "chg_20d": null,
+          "vol_ratio": 0.71,
           "signal": "🟡 中立"
         },
         {
           "ticker": "XOP",
-          "price": 169.88,
-          "chg_1d": 1.16,
-          "chg_5d": -0.04,
-          "chg_20d": -14.86,
-          "vol_ratio": 0.44,
+          "price": 171.99,
+          "chg_1d": 1.24,
+          "chg_5d": 2.34,
+          "chg_20d": null,
+          "vol_ratio": 0.87,
           "signal": "🟡 中立"
         },
         {
           "ticker": "OIH",
-          "price": 356.25,
-          "chg_1d": 2.72,
-          "chg_5d": 3.05,
-          "chg_20d": -12.66,
-          "vol_ratio": 0.37,
-          "signal": "🟢 強気"
+          "price": 359.17,
+          "chg_1d": 0.82,
+          "chg_5d": 8.93,
+          "chg_20d": null,
+          "vol_ratio": 0.93,
+          "signal": "🟡 中立"
         }
       ]
     },
@@ -89,30 +89,30 @@
       "etfs": [
         {
           "ticker": "ICLN",
-          "price": 14.75,
-          "chg_1d": 3.87,
-          "chg_5d": 1.79,
-          "chg_20d": -5.99,
-          "vol_ratio": 0.31,
+          "price": 14.89,
+          "chg_1d": 0.95,
+          "chg_5d": 7.59,
+          "chg_20d": null,
+          "vol_ratio": 0.81,
           "signal": "🟡 中立"
         },
         {
           "ticker": "TAN",
-          "price": 37.05,
-          "chg_1d": 5.38,
-          "chg_5d": 1.15,
-          "chg_20d": -10.03,
-          "vol_ratio": 0.43,
+          "price": 37.22,
+          "chg_1d": 0.46,
+          "chg_5d": 9.57,
+          "chg_20d": null,
+          "vol_ratio": 0.82,
           "signal": "🟡 中立"
         },
         {
           "ticker": "QCLN",
-          "price": 40.55,
-          "chg_1d": 4.51,
-          "chg_5d": 0.8,
-          "chg_20d": -9.26,
-          "vol_ratio": 0.18,
-          "signal": "🟡 中立"
+          "price": 41.74,
+          "chg_1d": 2.93,
+          "chg_5d": 13.21,
+          "chg_20d": null,
+          "vol_ratio": 0.22,
+          "signal": "🟢 強気"
         }
       ]
     },
@@ -123,43 +123,43 @@
         "輸出規制(BIS)",
         "中国デカップリング"
       ],
-      "theme_signal": "🟡 中立",
+      "theme_signal": "🟢 強気",
       "etfs": [
         {
           "ticker": "SOXX",
-          "price": 134.07,
-          "chg_1d": 4.76,
-          "chg_5d": -2.81,
-          "chg_20d": -21.73,
-          "vol_ratio": 0.8,
-          "signal": "🟡 中立"
+          "price": 137.91,
+          "chg_1d": 2.86,
+          "chg_5d": 11.76,
+          "chg_20d": null,
+          "vol_ratio": 0.7,
+          "signal": "🟢 強気"
         },
         {
           "ticker": "SMH",
-          "price": 440.06,
-          "chg_1d": 4.17,
-          "chg_5d": -1.66,
-          "chg_20d": -21.65,
-          "vol_ratio": 0.56,
-          "signal": "🟡 中立"
+          "price": 449.22,
+          "chg_1d": 2.08,
+          "chg_5d": 12.29,
+          "chg_20d": null,
+          "vol_ratio": 0.81,
+          "signal": "🟢 強気"
         },
         {
           "ticker": "AIQ",
-          "price": 55.48,
-          "chg_1d": 3.74,
-          "chg_5d": 1.95,
-          "chg_20d": -11.85,
-          "vol_ratio": 0.39,
-          "signal": "🟡 中立"
+          "price": 56.27,
+          "chg_1d": 1.42,
+          "chg_5d": 10.29,
+          "chg_20d": null,
+          "vol_ratio": 0.64,
+          "signal": "🟢 強気"
         },
         {
           "ticker": "ROBT",
-          "price": 51.16,
-          "chg_1d": 3.4,
-          "chg_5d": 2.58,
-          "chg_20d": -12.17,
-          "vol_ratio": 0.64,
-          "signal": "🟡 中立"
+          "price": 51.99,
+          "chg_1d": 1.62,
+          "chg_5d": 10.48,
+          "chg_20d": null,
+          "vol_ratio": 2.18,
+          "signal": "🟢 強気"
         }
       ]
     },
@@ -174,38 +174,38 @@
       "etfs": [
         {
           "ticker": "XLV",
-          "price": 184.2,
-          "chg_1d": 0.28,
-          "chg_5d": 3.8,
-          "chg_20d": 0.09,
-          "vol_ratio": 0.38,
+          "price": 183.3,
+          "chg_1d": -0.49,
+          "chg_5d": 3.42,
+          "chg_20d": null,
+          "vol_ratio": 0.84,
           "signal": "🟡 中立"
         },
         {
           "ticker": "IBB",
-          "price": 219.6,
-          "chg_1d": 0.61,
-          "chg_5d": 7.8,
-          "chg_20d": 0.8,
-          "vol_ratio": 0.36,
-          "signal": "🟡 中立"
-        },
-        {
-          "ticker": "IHF",
-          "price": 56.16,
-          "chg_1d": 1.13,
-          "chg_5d": 3.85,
-          "chg_20d": -6.66,
-          "vol_ratio": 0.27,
+          "price": 220.49,
+          "chg_1d": 0.41,
+          "chg_5d": 10.5,
+          "chg_20d": null,
+          "vol_ratio": 1.82,
           "signal": "🟢 強気"
         },
         {
+          "ticker": "IHF",
+          "price": 56.17,
+          "chg_1d": 0.02,
+          "chg_5d": 3.1,
+          "chg_20d": null,
+          "vol_ratio": 0.45,
+          "signal": "🟡 中立"
+        },
+        {
           "ticker": "XBI",
-          "price": 158.5,
-          "chg_1d": 1.21,
-          "chg_5d": 9.98,
-          "chg_20d": 0.45,
-          "vol_ratio": 0.52,
+          "price": 160.26,
+          "chg_1d": 1.11,
+          "chg_5d": 14.32,
+          "chg_20d": null,
+          "vol_ratio": 0.87,
           "signal": "🟢 強気"
         }
       ]
@@ -222,39 +222,39 @@
       "etfs": [
         {
           "ticker": "XLF",
-          "price": 57.16,
-          "chg_1d": 1.15,
-          "chg_5d": 2.84,
-          "chg_20d": 0.39,
-          "vol_ratio": 0.51,
+          "price": 56.87,
+          "chg_1d": -0.51,
+          "chg_5d": 4.21,
+          "chg_20d": null,
+          "vol_ratio": 0.92,
           "signal": "🟡 中立"
         },
         {
           "ticker": "KBE",
-          "price": 64.57,
-          "chg_1d": 0.72,
-          "chg_5d": 2.09,
-          "chg_20d": -2.84,
-          "vol_ratio": 0.4,
+          "price": 63.74,
+          "chg_1d": -1.29,
+          "chg_5d": 2.26,
+          "chg_20d": null,
+          "vol_ratio": 0.75,
           "signal": "🟡 中立"
         },
         {
           "ticker": "KBWB",
-          "price": 85.49,
-          "chg_1d": 1.45,
-          "chg_5d": 1.4,
-          "chg_20d": -5.12,
-          "vol_ratio": 0.26,
+          "price": 85.0,
+          "chg_1d": -0.57,
+          "chg_5d": 4.03,
+          "chg_20d": null,
+          "vol_ratio": 1.07,
           "signal": "🟡 中立"
         },
         {
           "ticker": "BITB",
-          "price": 32.47,
-          "chg_1d": -0.55,
-          "chg_5d": -3.45,
-          "chg_20d": -25.9,
-          "vol_ratio": 1.44,
-          "signal": "🟡 中立"
+          "price": 31.56,
+          "chg_1d": -2.8,
+          "chg_5d": -0.32,
+          "chg_20d": null,
+          "vol_ratio": 2.11,
+          "signal": "🔴 弱気"
         }
       ]
     },
@@ -269,29 +269,29 @@
       "etfs": [
         {
           "ticker": "PAVE",
-          "price": 52.3,
-          "chg_1d": 1.79,
-          "chg_5d": 2.63,
-          "chg_20d": -4.02,
-          "vol_ratio": 0.38,
+          "price": 52.52,
+          "chg_1d": 0.42,
+          "chg_5d": 7.1,
+          "chg_20d": null,
+          "vol_ratio": 0.51,
           "signal": "🟡 中立"
         },
         {
           "ticker": "IGF",
-          "price": 66.0,
-          "chg_1d": 0.44,
-          "chg_5d": 1.79,
-          "chg_20d": 0.56,
-          "vol_ratio": 0.58,
+          "price": 65.95,
+          "chg_1d": -0.08,
+          "chg_5d": 2.74,
+          "chg_20d": null,
+          "vol_ratio": 1.22,
           "signal": "🟡 中立"
         },
         {
           "ticker": "IFRA",
-          "price": 57.38,
-          "chg_1d": 1.04,
-          "chg_5d": 2.54,
-          "chg_20d": -1.98,
-          "vol_ratio": 1.01,
+          "price": 57.37,
+          "chg_1d": -0.02,
+          "chg_5d": 4.84,
+          "chg_20d": null,
+          "vol_ratio": 0.57,
           "signal": "🟡 中立"
         }
       ]
@@ -303,42 +303,42 @@
         "台湾情勢",
         "デリスキング"
       ],
-      "theme_signal": "🟢 強気",
+      "theme_signal": "🟡 中立",
       "etfs": [
         {
           "ticker": "KWEB",
-          "price": 22.11,
-          "chg_1d": 4.44,
-          "chg_5d": 3.75,
-          "chg_20d": -2.98,
-          "vol_ratio": 1.0,
-          "signal": "🟢 強気"
+          "price": 21.83,
+          "chg_1d": -1.27,
+          "chg_5d": 5.36,
+          "chg_20d": null,
+          "vol_ratio": 0.7,
+          "signal": "🟡 中立"
         },
         {
           "ticker": "FXI",
-          "price": 31.99,
-          "chg_1d": 2.2,
-          "chg_5d": 0.63,
-          "chg_20d": -2.14,
-          "vol_ratio": 0.9,
+          "price": 31.78,
+          "chg_1d": -0.66,
+          "chg_5d": 1.76,
+          "chg_20d": null,
+          "vol_ratio": 1.1,
           "signal": "🟡 中立"
         },
         {
           "ticker": "CQQQ",
-          "price": 37.45,
-          "chg_1d": 8.11,
-          "chg_5d": 4.14,
-          "chg_20d": -3.33,
-          "vol_ratio": 0.83,
+          "price": 38.15,
+          "chg_1d": 1.87,
+          "chg_5d": 10.71,
+          "chg_20d": null,
+          "vol_ratio": 1.04,
           "signal": "🟢 強気"
         },
         {
           "ticker": "EWJ",
-          "price": 89.07,
-          "chg_1d": 2.09,
-          "chg_5d": 2.37,
-          "chg_20d": -6.18,
-          "vol_ratio": 0.47,
+          "price": 89.93,
+          "chg_1d": 0.97,
+          "chg_5d": 7.79,
+          "chg_20d": null,
+          "vol_ratio": 0.77,
           "signal": "🟡 中立"
         }
       ]
@@ -354,21 +354,21 @@
       "etfs": [
         {
           "ticker": "MOO",
-          "price": 81.01,
-          "chg_1d": 1.48,
-          "chg_5d": 1.82,
-          "chg_20d": 0.36,
-          "vol_ratio": 0.45,
+          "price": 80.37,
+          "chg_1d": -0.79,
+          "chg_5d": 2.4,
+          "chg_20d": null,
+          "vol_ratio": 5.39,
           "signal": "🟡 中立"
         },
         {
           "ticker": "DBA",
-          "price": 26.75,
-          "chg_1d": 1.56,
-          "chg_5d": 2.06,
-          "chg_20d": -1.55,
-          "vol_ratio": 2.19,
-          "signal": "🟢 強気"
+          "price": 26.47,
+          "chg_1d": -1.05,
+          "chg_5d": 1.22,
+          "chg_20d": null,
+          "vol_ratio": 0.83,
+          "signal": "🟡 中立"
         },
         {
           "ticker": "SOIL",
@@ -388,34 +388,34 @@
         "Space Force",
         "FCC周波数"
       ],
-      "theme_signal": "🟡 中立",
+      "theme_signal": "🟢 強気",
       "etfs": [
         {
           "ticker": "UFO",
-          "price": 38.47,
-          "chg_1d": 3.61,
-          "chg_5d": 1.32,
-          "chg_20d": -7.79,
-          "vol_ratio": 0.59,
-          "signal": "🟡 中立"
+          "price": 39.55,
+          "chg_1d": 2.81,
+          "chg_5d": 10.26,
+          "chg_20d": null,
+          "vol_ratio": 1.07,
+          "signal": "🟢 強気"
         },
         {
           "ticker": "ARKX",
-          "price": 27.01,
-          "chg_1d": 3.96,
-          "chg_5d": 1.54,
-          "chg_20d": -12.84,
-          "vol_ratio": 0.39,
-          "signal": "🟡 中立"
+          "price": 27.62,
+          "chg_1d": 2.26,
+          "chg_5d": 11.06,
+          "chg_20d": null,
+          "vol_ratio": 0.41,
+          "signal": "🟢 強気"
         },
         {
           "ticker": "WCLD",
-          "price": 41.7,
-          "chg_1d": 2.06,
-          "chg_5d": 4.93,
-          "chg_20d": -7.76,
-          "vol_ratio": 0.25,
-          "signal": "🟢 強気"
+          "price": 41.72,
+          "chg_1d": 0.05,
+          "chg_5d": 8.0,
+          "chg_20d": null,
+          "vol_ratio": 1.18,
+          "signal": "🟡 中立"
         }
       ]
     }
