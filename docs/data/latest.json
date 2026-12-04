@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 21:22 JST",
+  "generated_at": "2026-12-04 10:57 JST",
   "themes": {
     "defense": {
       "label": "防衛・安全保障",
@@ -13,12 +13,12 @@
       "etfs": [
         {
           "ticker": "ITA",
-          "price": 73.74,
-          "chg_1d": 1.42,
-          "chg_5d": 7.23,
-          "chg_20d": 3.94,
-          "vol_ratio": 0.56,
-          "signal": "🟢 強気"
+          "price": null,
+          "chg_1d": null,
+          "chg_5d": null,
+          "chg_20d": null,
+          "vol_ratio": null,
+          "signal": "⚠️ データ不足"
         },
         {
           "ticker": "XAR",
@@ -35,7 +35,7 @@
           "chg_1d": 4.33,
           "chg_5d": 22.82,
           "chg_20d": 8.89,
-          "vol_ratio": 0.83,
+          "vol_ratio": 0.84,
           "signal": "🟢 強気"
         }
       ]
@@ -51,10 +51,10 @@
       "etfs": [
         {
           "ticker": "XLE",
-          "price": 62.82,
-          "chg_1d": -1.29,
-          "chg_5d": 3.15,
-          "chg_20d": -1.1,
+          "price": 62.83,
+          "chg_1d": -1.27,
+          "chg_5d": 3.17,
+          "chg_20d": -1.09,
           "vol_ratio": 0.64,
           "signal": "🟡 中立"
         },
@@ -64,7 +64,7 @@
           "chg_1d": -2.11,
           "chg_5d": 2.48,
           "chg_20d": -4.01,
-          "vol_ratio": 0.83,
+          "vol_ratio": 0.84,
           "signal": "🟡 中立"
         },
         {
@@ -111,7 +111,7 @@
           "chg_1d": 2.02,
           "chg_5d": 15.67,
           "chg_20d": -0.64,
-          "vol_ratio": 0.59,
+          "vol_ratio": 0.6,
           "signal": "🟢 強気"
         }
       ]
@@ -131,7 +131,7 @@
           "chg_1d": 4.35,
           "chg_5d": 15.1,
           "chg_20d": -1.89,
-          "vol_ratio": 0.71,
+          "vol_ratio": 0.73,
           "signal": "🟢 強気"
         },
         {
@@ -140,7 +140,7 @@
           "chg_1d": 3.02,
           "chg_5d": 11.06,
           "chg_20d": -6.96,
-          "vol_ratio": 0.59,
+          "vol_ratio": 0.61,
           "signal": "🟢 強気"
         },
         {
@@ -149,7 +149,7 @@
           "chg_1d": 1.08,
           "chg_5d": 8.26,
           "chg_20d": -3.29,
-          "vol_ratio": 0.46,
+          "vol_ratio": 0.47,
           "signal": "🟢 強気"
         },
         {
@@ -178,7 +178,7 @@
           "chg_1d": -0.72,
           "chg_5d": -0.63,
           "chg_20d": -3.76,
-          "vol_ratio": 0.82,
+          "vol_ratio": 0.83,
           "signal": "🟡 中立"
         },
         {
@@ -187,7 +187,7 @@
           "chg_1d": 0.22,
           "chg_5d": 3.93,
           "chg_20d": 2.58,
-          "vol_ratio": 0.82,
+          "vol_ratio": 0.83,
           "signal": "🟡 中立"
         },
         {
@@ -253,7 +253,7 @@
           "chg_1d": -11.97,
           "chg_5d": -12.83,
           "chg_20d": -34.45,
-          "vol_ratio": 4.25,
+          "vol_ratio": 4.29,
           "signal": "🔴 弱気"
         }
       ]
@@ -338,7 +338,7 @@
           "chg_1d": 0.71,
           "chg_5d": 5.3,
           "chg_20d": -2.12,
-          "vol_ratio": 0.99,
+          "vol_ratio": 1.02,
           "signal": "🟡 中立"
         }
       ]
@@ -358,7 +358,7 @@
           "chg_1d": 0.26,
           "chg_5d": 1.65,
           "chg_20d": -3.06,
-          "vol_ratio": 0.25,
+          "vol_ratio": 0.38,
           "signal": "🟡 中立"
         },
         {
