@@ -1,0 +1,423 @@
+{
+  "generated_at": "2026-12-24 02:18 JST",
+  "themes": {
+    "defense": {
+      "label": "防衛・安全保障",
+      "triggers": [
+        "NDAA",
+        "国防予算",
+        "NATO",
+        "武器輸出"
+      ],
+      "theme_signal": "🟡 中立",
+      "etfs": [
+        {
+          "ticker": "ITA",
+          "price": 74.33,
+          "chg_1d": -0.46,
+          "chg_5d": 4.38,
+          "chg_20d": null,
+          "vol_ratio": 0.69,
+          "signal": "🟡 中立"
+        },
+        {
+          "ticker": "XAR",
+          "price": 238.0,
+          "chg_1d": -1.45,
+          "chg_5d": 4.92,
+          "chg_20d": null,
+          "vol_ratio": 0.51,
+          "signal": "🟡 中立"
+        },
+        {
+          "ticker": "DFEN",
+          "price": 54.9,
+          "chg_1d": -1.37,
+          "chg_5d": 13.08,
+          "chg_20d": null,
+          "vol_ratio": 1.05,
+          "signal": "🟡 中立"
+        }
+      ]
+    },
+    "energy_fossil": {
+      "label": "化石燃料エネルギー",
+      "triggers": [
+        "LNG輸出許可",
+        "EPA規制緩和",
+        "掘削権"
+      ],
+      "theme_signal": "🟢 強気",
+      "etfs": [
+        {
+          "ticker": "XLE",
+          "price": 61.45,
+          "chg_1d": 1.49,
+          "chg_5d": 8.6,
+          "chg_20d": null,
+          "vol_ratio": 0.7,
+          "signal": "🟢 強気"
+        },
+        {
+          "ticker": "XOP",
+          "price": 163.87,
+          "chg_1d": 2.11,
+          "chg_5d": 8.4,
+          "chg_20d": null,
+          "vol_ratio": 0.62,
+          "signal": "🟢 強気"
+        },
+        {
+          "ticker": "OIH",
+          "price": 346.21,
+          "chg_1d": 0.3,
+          "chg_5d": 10.3,
+          "chg_20d": null,
+          "vol_ratio": 0.76,
+          "signal": "🟡 中立"
+        }
+      ]
+    },
+    "energy_clean": {
+      "label": "クリーンエネルギー",
+      "triggers": [
+        "IRA予算",
+        "太陽光補助金",
+        "EV税控除"
+      ],
+      "theme_signal": "🟡 中立",
+      "etfs": [
+        {
+          "ticker": "ICLN",
+          "price": 14.82,
+          "chg_1d": -0.74,
+          "chg_5d": 3.49,
+          "chg_20d": null,
+          "vol_ratio": 0.92,
+          "signal": "🟡 中立"
+        },
+        {
+          "ticker": "TAN",
+          "price": 38.13,
+          "chg_1d": -1.45,
+          "chg_5d": 4.18,
+          "chg_20d": null,
+          "vol_ratio": 0.88,
+          "signal": "🟡 中立"
+        },
+        {
+          "ticker": "QCLN",
+          "price": 43.23,
+          "chg_1d": -2.35,
+          "chg_5d": 9.72,
+          "chg_20d": null,
+          "vol_ratio": 2.83,
+          "signal": "🟡 中立"
+        }
+      ]
+    },
+    "ai_semicon": {
+      "label": "AI・半導体",
+      "triggers": [
+        "CHIPS法",
+        "輸出規制(BIS)",
+        "中国デカップリング"
+      ],
+      "theme_signal": "🟡 中立",
+      "etfs": [
+        {
+          "ticker": "SOXX",
+          "price": 140.61,
+          "chg_1d": -4.68,
+          "chg_5d": 9.51,
+          "chg_20d": null,
+          "vol_ratio": 0.46,
+          "signal": "🟡 中立"
+        },
+        {
+          "ticker": "SMH",
+          "price": 443.85,
+          "chg_1d": -4.74,
+          "chg_5d": 8.65,
+          "chg_20d": null,
+          "vol_ratio": 0.66,
+          "signal": "🟡 中立"
+        },
+        {
+          "ticker": "AIQ",
+          "price": 58.61,
+          "chg_1d": -1.6,
+          "chg_5d": 7.17,
+          "chg_20d": null,
+          "vol_ratio": 0.71,
+          "signal": "🟡 中立"
+        },
+        {
+          "ticker": "ROBT",
+          "price": 53.61,
+          "chg_1d": -2.24,
+          "chg_5d": 5.99,
+          "chg_20d": null,
+          "vol_ratio": 1.65,
+          "signal": "🟡 中立"
+        }
+      ]
+    },
+    "healthcare": {
+      "label": "医療・薬価",
+      "triggers": [
+        "Medicare交渉薬",
+        "FDA人員",
+        "RFK発言"
+      ],
+      "theme_signal": "🟡 中立",
+      "etfs": [
+        {
+          "ticker": "XLV",
+          "price": 178.54,
+          "chg_1d": 0.27,
+          "chg_5d": 1.92,
+          "chg_20d": null,
+          "vol_ratio": 0.59,
+          "signal": "🟡 中立"
+        },
+        {
+          "ticker": "IBB",
+          "price": 219.48,
+          "chg_1d": -0.68,
+          "chg_5d": 2.08,
+          "chg_20d": null,
+          "vol_ratio": 0.79,
+          "signal": "🟡 中立"
+        },
+        {
+          "ticker": "IHF",
+          "price": 55.85,
+          "chg_1d": -0.41,
+          "chg_5d": 3.71,
+          "chg_20d": null,
+          "vol_ratio": 3.24,
+          "signal": "🟡 中立"
+        },
+        {
+          "ticker": "XBI",
+          "price": 155.5,
+          "chg_1d": -1.66,
+          "chg_5d": 0.32,
+          "chg_20d": null,
+          "vol_ratio": 0.81,
+          "signal": "🟡 中立"
+        }
+      ]
+    },
+    "finance": {
+      "label": "金融・規制",
+      "triggers": [
+        "SEC方針",
+        "CFPB",
+        "暗号資産規制",
+        "銀行M&A"
+      ],
+      "theme_signal": "🟡 中立",
+      "etfs": [
+        {
+          "ticker": "XLF",
+          "price": 55.25,
+          "chg_1d": 0.55,
+          "chg_5d": 5.03,
+          "chg_20d": null,
+          "vol_ratio": 0.53,
+          "signal": "🟡 中立"
+        },
+        {
+          "ticker": "KBE",
+          "price": 56.7,
+          "chg_1d": 0.07,
+          "chg_5d": 2.4,
+          "chg_20d": null,
+          "vol_ratio": 0.44,
+          "signal": "🟡 中立"
+        },
+        {
+          "ticker": "KBWB",
+          "price": 78.6,
+          "chg_1d": -0.15,
+          "chg_5d": 4.84,
+          "chg_20d": null,
+          "vol_ratio": 0.98,
+          "signal": "🟡 中立"
+        },
+        {
+          "ticker": "BITB",
+          "price": 25.49,
+          "chg_1d": 5.24,
+          "chg_5d": 3.66,
+          "chg_20d": null,
+          "vol_ratio": 0.74,
+          "signal": "🟢 強気"
+        }
+      ]
+    },
+    "infrastructure": {
+      "label": "インフラ・建設",
+      "triggers": [
+        "IIJA執行",
+        "政府契約(USAspending)",
+        "予算継続決議"
+      ],
+      "theme_signal": "🟡 中立",
+      "etfs": [
+        {
+          "ticker": "PAVE",
+          "price": 52.42,
+          "chg_1d": -0.34,
+          "chg_5d": 4.8,
+          "chg_20d": null,
+          "vol_ratio": 2.83,
+          "signal": "🟡 中立"
+        },
+        {
+          "ticker": "IGF",
+          "price": 64.83,
+          "chg_1d": 0.71,
+          "chg_5d": 2.95,
+          "chg_20d": null,
+          "vol_ratio": 0.56,
+          "signal": "🟡 中立"
+        },
+        {
+          "ticker": "IFRA",
+          "price": 57.2,
+          "chg_1d": 0.14,
+          "chg_5d": 4.57,
+          "chg_20d": null,
+          "vol_ratio": 0.48,
+          "signal": "🟡 中立"
+        }
+      ]
+    },
+    "trade_china": {
+      "label": "貿易・関税・中国",
+      "triggers": [
+        "追加関税",
+        "台湾情勢",
+        "デリスキング"
+      ],
+      "theme_signal": "🟡 中立",
+      "etfs": [
+        {
+          "ticker": "KWEB",
+          "price": 22.21,
+          "chg_1d": 0.09,
+          "chg_5d": 2.21,
+          "chg_20d": null,
+          "vol_ratio": 0.86,
+          "signal": "🟡 中立"
+        },
+        {
+          "ticker": "FXI",
+          "price": 31.2,
+          "chg_1d": 1.0,
+          "chg_5d": 3.11,
+          "chg_20d": null,
+          "vol_ratio": 1.23,
+          "signal": "🟡 中立"
+        },
+        {
+          "ticker": "CQQQ",
+          "price": 36.86,
+          "chg_1d": -2.31,
+          "chg_5d": -0.02,
+          "chg_20d": null,
+          "vol_ratio": 0.79,
+          "signal": "🟡 中立"
+        },
+        {
+          "ticker": "EWJ",
+          "price": 89.46,
+          "chg_1d": 0.02,
+          "chg_5d": 5.25,
+          "chg_20d": null,
+          "vol_ratio": 0.68,
+          "signal": "🟡 中立"
+        }
+      ]
+    },
+    "agri": {
+      "label": "農業・食料安全保障",
+      "triggers": [
+        "Farm Bill",
+        "穀物輸出規制",
+        "肥料関税"
+      ],
+      "theme_signal": "🟡 中立",
+      "etfs": [
+        {
+          "ticker": "MOO",
+          "price": 77.6,
+          "chg_1d": 0.54,
+          "chg_5d": 1.73,
+          "chg_20d": null,
+          "vol_ratio": 0.41,
+          "signal": "🟡 中立"
+        },
+        {
+          "ticker": "DBA",
+          "price": 25.59,
+          "chg_1d": -0.74,
+          "chg_5d": -1.43,
+          "chg_20d": null,
+          "vol_ratio": 0.34,
+          "signal": "🟡 中立"
+        },
+        {
+          "ticker": "SOIL",
+          "price": null,
+          "chg_1d": null,
+          "chg_5d": null,
+          "chg_20d": null,
+          "vol_ratio": null,
+          "signal": "⚠️ データ不足"
+        }
+      ]
+    },
+    "space": {
+      "label": "宇宙・次世代通信",
+      "triggers": [
+        "NASA予算",
+        "Space Force",
+        "FCC周波数"
+      ],
+      "theme_signal": "🟡 中立",
+      "etfs": [
+        {
+          "ticker": "UFO",
+          "price": 41.45,
+          "chg_1d": -1.71,
+          "chg_5d": 5.93,
+          "chg_20d": null,
+          "vol_ratio": 1.1,
+          "signal": "🟡 中立"
+        },
+        {
+          "ticker": "ARKX",
+          "price": 29.09,
+          "chg_1d": -2.2,
+          "chg_5d": 5.9,
+          "chg_20d": null,
+          "vol_ratio": 0.57,
+          "signal": "🟡 中立"
+        },
+        {
+          "ticker": "WCLD",
+          "price": 42.69,
+          "chg_1d": -0.09,
+          "chg_5d": 5.96,
+          "chg_20d": null,
+          "vol_ratio": 0.47,
+          "signal": "🟡 中立"
+        }
+      ]
+    }
+  }
+}
